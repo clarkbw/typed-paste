@@ -6,8 +6,8 @@
 -- Tune the constants below before a demo to taste.
 
 -- Timing constants (milliseconds unless noted)
-property MIN_DELAY : 15       -- minimum per-character delay
-property MAX_DELAY : 45       -- maximum per-character delay
+property MIN_DELAY : 60       -- minimum per-character delay
+property MAX_DELAY : 130      -- maximum per-character delay
 property PAUSE_MIN : 150      -- min extra pause after . ! ?
 property PAUSE_MAX : 400      -- max extra pause after . ! ?
 property LEAD_IN : 0.4        -- seconds to wait before typing starts (focus settles)
